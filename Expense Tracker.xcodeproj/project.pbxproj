@@ -7,6 +7,9 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		5600CB0B2D81949C00544CB3 /* AddExpenseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5600CB0A2D81949C00544CB3 /* AddExpenseView.swift */; };
+		567CEE5C2DB384BC0053F1BB /* ExpenseChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 567CEE5B2DB384BB0053F1BB /* ExpenseChartView.swift */; };
+		5684F2632DA2629700AF0C98 /* ExpenseRowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5684F2622DA2629700AF0C98 /* ExpenseRowView.swift */; };
 		56FAF3DA2D76E9A5004C2609 /* Expense_TrackerApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56FAF3D92D76E9A5004C2609 /* Expense_TrackerApp.swift */; };
 		56FAF3DC2D76E9A5004C2609 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56FAF3DB2D76E9A5004C2609 /* ContentView.swift */; };
 		56FAF3DE2D76E9A6004C2609 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 56FAF3DD2D76E9A6004C2609 /* Assets.xcassets */; };
@@ -14,6 +17,11 @@
 		56FAF3EB2D76E9A6004C2609 /* Expense_TrackerTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56FAF3EA2D76E9A6004C2609 /* Expense_TrackerTests.swift */; };
 		56FAF3F52D76E9A6004C2609 /* Expense_TrackerUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56FAF3F42D76E9A6004C2609 /* Expense_TrackerUITests.swift */; };
 		56FAF3F72D76E9A6004C2609 /* Expense_TrackerUITestsLaunchTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56FAF3F62D76E9A6004C2609 /* Expense_TrackerUITestsLaunchTests.swift */; };
+		56FAF4082D78352D004C2609 /* ExpenseViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56FAF4072D78352D004C2609 /* ExpenseViewModel.swift */; };
+		56FAF40A2D78589E004C2609 /* Extentions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56FAF4092D78589E004C2609 /* Extentions.swift */; };
+		56FAF40C2D7C233D004C2609 /* EditExpenseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56FAF40B2D7C233D004C2609 /* EditExpenseView.swift */; };
+		56FAF40F2D7ED4E7004C2609 /* ExpenseModel.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 56FAF40D2D7ED4E7004C2609 /* ExpenseModel.xcdatamodeld */; };
+		56FAF4112D7ED94C004C2609 /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 56FAF4102D7ED94C004C2609 /* PersistenceController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -34,6 +42,9 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		5600CB0A2D81949C00544CB3 /* AddExpenseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AddExpenseView.swift; sourceTree = "<group>"; };
+		567CEE5B2DB384BB0053F1BB /* ExpenseChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseChartView.swift; sourceTree = "<group>"; };
+		5684F2622DA2629700AF0C98 /* ExpenseRowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseRowView.swift; sourceTree = "<group>"; };
 		56FAF3D62D76E9A5004C2609 /* Expense Tracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Expense Tracker.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		56FAF3D92D76E9A5004C2609 /* Expense_TrackerApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Expense_TrackerApp.swift; sourceTree = "<group>"; };
 		56FAF3DB2D76E9A5004C2609 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -44,6 +55,11 @@
 		56FAF3F02D76E9A6004C2609 /* Expense TrackerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "Expense TrackerUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 		56FAF3F42D76E9A6004C2609 /* Expense_TrackerUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Expense_TrackerUITests.swift; sourceTree = "<group>"; };
 		56FAF3F62D76E9A6004C2609 /* Expense_TrackerUITestsLaunchTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Expense_TrackerUITestsLaunchTests.swift; sourceTree = "<group>"; };
+		56FAF4072D78352D004C2609 /* ExpenseViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExpenseViewModel.swift; sourceTree = "<group>"; };
+		56FAF4092D78589E004C2609 /* Extentions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extentions.swift; sourceTree = "<group>"; };
+		56FAF40B2D7C233D004C2609 /* EditExpenseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditExpenseView.swift; sourceTree = "<group>"; };
+		56FAF40E2D7ED4E7004C2609 /* ExpenseModel.xcdatamodel */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = ExpenseModel.xcdatamodel; sourceTree = "<group>"; };
+		56FAF4102D7ED94C004C2609 /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -95,7 +111,15 @@
 			isa = PBXGroup;
 			children = (
 				56FAF3D92D76E9A5004C2609 /* Expense_TrackerApp.swift */,
+				567CEE5B2DB384BB0053F1BB /* ExpenseChartView.swift */,
 				56FAF3DB2D76E9A5004C2609 /* ContentView.swift */,
+				56FAF40D2D7ED4E7004C2609 /* ExpenseModel.xcdatamodeld */,
+				56FAF4102D7ED94C004C2609 /* PersistenceController.swift */,
+				5600CB0A2D81949C00544CB3 /* AddExpenseView.swift */,
+				5684F2622DA2629700AF0C98 /* ExpenseRowView.swift */,
+				56FAF4072D78352D004C2609 /* ExpenseViewModel.swift */,
+				56FAF40B2D7C233D004C2609 /* EditExpenseView.swift */,
+				56FAF4092D78589E004C2609 /* Extentions.swift */,
 				56FAF3DD2D76E9A6004C2609 /* Assets.xcassets */,
 				56FAF3DF2D76E9A6004C2609 /* Preview Content */,
 			);
@@ -257,8 +281,16 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				5600CB0B2D81949C00544CB3 /* AddExpenseView.swift in Sources */,
+				56FAF4112D7ED94C004C2609 /* PersistenceController.swift in Sources */,
 				56FAF3DC2D76E9A5004C2609 /* ContentView.swift in Sources */,
+				56FAF40F2D7ED4E7004C2609 /* ExpenseModel.xcdatamodeld in Sources */,
+				5684F2632DA2629700AF0C98 /* ExpenseRowView.swift in Sources */,
+				56FAF40A2D78589E004C2609 /* Extentions.swift in Sources */,
 				56FAF3DA2D76E9A5004C2609 /* Expense_TrackerApp.swift in Sources */,
+				56FAF40C2D7C233D004C2609 /* EditExpenseView.swift in Sources */,
+				567CEE5C2DB384BC0053F1BB /* ExpenseChartView.swift in Sources */,
+				56FAF4082D78352D004C2609 /* ExpenseViewModel.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -355,6 +387,7 @@
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
 				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
 			};
 			name = Debug;
 		};
@@ -410,6 +443,7 @@
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
 				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_VERSION = 5.0;
 				VALIDATE_PRODUCT = YES;
 			};
 			name = Release;
@@ -427,6 +461,7 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -455,6 +490,7 @@
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UIStatusBarStyle = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -582,6 +618,20 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCVersionGroup section */
+		56FAF40D2D7ED4E7004C2609 /* ExpenseModel.xcdatamodeld */ = {
+			isa = XCVersionGroup;
+			children = (
+				56FAF40E2D7ED4E7004C2609 /* ExpenseModel.xcdatamodel */,
+			);
+			currentVersion = 56FAF40E2D7ED4E7004C2609 /* ExpenseModel.xcdatamodel */;
+			name = ExpenseModel.xcdatamodeld;
+			path = "/Users/golnazhz/Desktop/Expense Tracker/Expense Tracker/ExpenseModel.xcdatamodeld";
+			sourceTree = "<group>";
+			versionGroupType = wrapper.xcdatamodel;
+		};
+/* End XCVersionGroup section */
 	};
 	rootObject = 56FAF3CE2D76E9A5004C2609 /* Project object */;
 }
